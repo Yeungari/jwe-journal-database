@@ -1,0 +1,184 @@
+{
+  "database_name": "JWE Journal Proposal Database",
+  "version": "1.0",
+  "updated_date": "2026-08-26",
+  "records": [
+    {
+      "port": "华珍",
+      "date": "2026-08-25",
+      "direction": "面向电网基建领域智能化应用的关键技术研究",
+      "topics": [
+        {
+          "cn": "面向智能基建管理的知识增强Web服务框架——基于层级图谱推理",
+          "en": "A Knowledge-Enhanced Web Service Framework for Intelligent Infrastructure Management with Hierarchical Graph Reasoning",
+          "fit": "95%-97%",
+          "note": "任务2"
+        },
+        {
+          "cn": "面向企业基建智能服务的云边协同Web智能框架——基于大小模型协同机制",
+          "en": "A Collaborative Cloud-Edge Web Intelligence Framework for Enterprise Infrastructure Services with Large and Small Model Coordination",
+          "fit": "93%-96%",
+          "note": "任务5"
+        },
+        {
+          "cn": "面向智能基建工程审核的知识增强Web合规服务框架——基于检索驱动推理",
+          "en": "A Knowledge-Augmented Web Compliance Service Framework for Intelligent Infrastructure Engineering Review with Retrieval-Driven Reasoning",
+          "fit": "95%",
+          "note": "任务6"
+        },
+        {
+          "cn": "面向基建工程文档的多模态Web知识服务框架——基于自适应信息抽取",
+          "en": "A Multimodal Web Knowledge Service Framework for Infrastructure Engineering Documents with Adaptive Information Extraction",
+          "fit": "90%-93%",
+          "note": "任务1+任务7"
+        }
+      ]
+    },
+    {
+      "port": "华珍",
+      "date": "2026-08-21",
+      "direction": "面向电力场景的人工智能智能决策与数字化业务支持体系设计",
+      "topics": [
+        {
+          "cn": "面向数字化电力业务的AI驱动自适应Web服务编排框架——基于上下文感知智能决策支持",
+          "en": "An AI-Driven Adaptive Web Service Orchestration Framework for Digital Power Business with Context-Aware Decision Support",
+          "fit": "94%-96%",
+          "note": "Web服务编排 + 智能决策支持"
+        },
+        {
+          "cn": "面向数字化电力系统智能决策的知识增强Web数据服务框架——基于自适应跨服务信息融合",
+          "en": "A Knowledge-Enhanced Web Data Service Framework for Intelligent Decision Support in Digital Power Systems with Adaptive Cross-Service Information Fusion",
+          "fit": "92%-95%",
+          "note": "Web数据服务 + 知识增强"
+        }
+      ]
+    },
+    {
+      "port": "华珍",
+      "date": "2026-08-21",
+      "direction": "人工智能在供配电系统中的检测与预警",
+      "topics": [
+        {
+          "cn": "面向供配电系统的AI驱动运行时监测与预警Web服务框架——基于跨服务状态感知",
+          "en": "An AI-Driven Runtime Monitoring and Early-Warning Web Service Framework for Power Distribution Systems with Cross-Service State Awareness",
+          "fit": "94%-96%",
+          "note": "运行时监测 + 预警Web服务"
+        }
+      ]
+    },
+    {
+      "port": "华",
+      "date": "2026-08-04",
+      "direction": "电力营销稽查/服务导向数据流异常检测",
+      "topics": [
+        {
+          "cn": "面向服务导向Web数据流的运行时监测框架——基于耦合特征表示的异常识别",
+          "en": "A Runtime Monitoring Framework for Service-Oriented Web Data Streams with Coupled Feature Representation-Based Anomaly Identification",
+          "fit": "92%-94%",
+          "note": "营销稽查应用"
+        },
+        {
+          "cn": "面向分布式Web系统的运行时服务智能框架——基于跨服务依赖建模与自适应异常检测",
+          "en": "A Runtime Service Intelligence Framework for Distributed Web Systems with Cross-Service Dependency Modeling and Adaptive Anomaly Detection",
+          "fit": "94%-96%",
+          "note": "关联异常与根因定位"
+        }
+      ]
+    },
+    {
+      "port": "重庆殷",
+      "date": "2026-08-17",
+      "direction": "绿电绿证",
+      "topics": [
+        {
+          "cn": "面向可再生电力管理的云原生Web服务平台——基于动态绿证验证",
+          "en": "A Cloud-Native Web Service Platform for Renewable Electricity Management with Dynamic Green Certificate Verification",
+          "fit": "93%-95%",
+          "note": "Cloud-Native Web Service Platform"
+        }
+      ]
+    },
+    {
+      "port": "匡",
+      "date": "2026-08-17",
+      "direction": "金融",
+      "topics": [
+        {
+          "cn": "面向金融平台的运行时智能Web服务监测框架——基于跨服务行为建模与自适应风险识别",
+          "en": "A Runtime Intelligent Web Service Monitoring Framework for Financial Platforms with Cross-Service Behavior Modeling and Adaptive Risk Identification",
+          "fit": "93%-95%",
+          "note": "金融场景；Web服务运行时监测"
+        },
+        {
+          "cn": "面向智能金融决策支持的知识增强Web数据服务框架——基于自适应多源信息融合",
+          "en": "A Knowledge-Enhanced Web Data Service Framework for Intelligent Financial Decision Support with Adaptive Multi-Source Information Fusion",
+          "fit": "90%-93%",
+          "note": "金融场景；Web数据服务"
+        }
+      ]
+    },
+    {
+      "port": "未指定",
+      "date": "2026-08-21",
+      "direction": "企业业财政策智能问答 / GraphRAG",
+      "topics": [
+        {
+          "cn": "权限感知的Web知识服务架构——基于层级GraphRAG与细粒度检索路由",
+          "en": "A Permission-Aware Web Knowledge Service Architecture with Hierarchical GraphRAG and Fine-Grained Retrieval Routing",
+          "fit": "95%-97%",
+          "note": "业财政策作为权限与层级检索验证场景"
+        }
+      ]
+    }
+  ],
+  "alternative_journals": [
+    {
+      "priority": "A",
+      "journal": "Computers, Materials & Continua",
+      "note": "高发文量综合计算机备选"
+    },
+    {
+      "priority": "A",
+      "journal": "Applied Sciences",
+      "note": "高发文量工程/计算机综合备选"
+    },
+    {
+      "priority": "A",
+      "journal": "IEEE Access",
+      "note": "高发文量综合工程/计算机备选"
+    },
+    {
+      "priority": "A",
+      "journal": "Cluster Computing",
+      "note": "云边、微服务、资源调度与分布式系统备选"
+    },
+    {
+      "priority": "B",
+      "journal": "Journal of Cloud Computing",
+      "note": "主题较好，但发文量不算大、分区较高"
+    },
+    {
+      "priority": "B",
+      "journal": "World Wide Web",
+      "note": "Web数据、知识服务、RAG、实体匹配等稿件备选"
+    },
+    {
+      "priority": "B",
+      "journal": "Software: Practice and Experience",
+      "note": "系统实现和工程验证型稿件备选"
+    },
+    {
+      "priority": "高投稿门槛",
+      "journal": "International Journal of Web and Grid Services",
+      "note": "实际投稿流程要求4位推荐审稿人，并存在跨国限制"
+    }
+  ],
+  "rules": {
+    "P1": "近5年SCI/EI文献应能支撑核心方法与子机制。",
+    "P2": "核心贡献必须是Web Engineering问题，不能只是应用场景标签。",
+    "P3": "核心技术栈需保持一致并可验证。",
+    "P4": "重技术轻应用，行业场景用于验证。",
+    "P5": "同批题目技术路线避免重复。",
+    "P6": "采用Method X for Task Y with Sub-mechanism Z，避免技术堆砌。"
+  }
+}
